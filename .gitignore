@@ -1,0 +1,21 @@
+# CCS build output
+Debug/
+Release/
+*.obj
+*.out
+*.map
+*.d
+*.pp
+*.o
+*.bin
+*.hex
+
+# CCS / Eclipse local state
+.metadata/
+*/.metadata/
+_work/
+
+# Windows / editor
+Thumbs.db
+Desktop.ini
+*.swp
